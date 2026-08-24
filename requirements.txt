@@ -1,0 +1,9 @@
+# Checkpoint 4 - DPS: Limites, Desempenho de APIs e Streamlit
+# Instalacao:  pip install -r requirements.txt
+
+sympy>=1.12          # modelo simbolico e calculo dos limites
+numpy>=1.26          # avaliacao numerica vetorizada e ajuste linear
+pandas>=2.0          # tabelas de dados e simulacoes
+matplotlib>=3.8      # graficos do notebook e da aplicacao
+streamlit>=1.30      # aplicacao interativa (app.py)
+jupyter>=1.0         # execucao do notebook checkpoint.ipynb
